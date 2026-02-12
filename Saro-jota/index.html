@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SARO&JOTA | Streetwear</title>
+<link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+<!-- ================= HEADER ================= -->
+<header class="brand-header">
+  <img src="img/logo.png" class="brand-logo" alt="SARO&JOTA">
+  <h1>SARO&JOTA</h1>
+  <p class="brand-slogan">TU LO IMAGINAS, NOSOTROS LO HACEMOS REALIDAD</p>
+</header>
+
+<!-- ================= FILTROS ================= -->
+<section class="filters">
+  <button onclick="filterProducts('all')">Todos</button>
+  <button onclick="filterProducts('hombre')">Hombre</button>
+  <button onclick="filterProducts('dama')">Dama</button>
+  <button onclick="filterProducts('niño')">Niño</button>
+  <button onclick="filterProducts('bebe')">Bebé</button>
+</section>
+
+<!-- ================= PRODUCTOS ================= -->
+<section class="shop">
+  <div class="products">
+
+    <!-- HOMBRE -->
+    <div class="product" data-category="hombre" data-price="60000">
+      <img src="img/productos/hombre1.png" alt="">
+      <h3>JOTA Classic</h3>
+      <p class="price">$60.000</p>
+      <select>
+        <option>S</option><option>M</option><option>L</option>
+        <option>XL</option><option>XXL</option>
+      </select>
+      <button onclick="addToCart(this)">Agregar al carrito</button>
+    </div>
+
+    <!-- DAMA -->
+    <div class="product" data-category="dama" data-price="58000">
+      <img src="img/productos/dama1.png" alt="">
+      <h3>SARO Urban</h3>
+      <p class="price">$58.000</p>
+      <select>
+        <option>S</option><option>M</option><option>L</option>
+        <option>XL</option><option>XXL</option>
+      </select>
+      <button onclick="addToCart(this)">Agregar al carrito</button>
+    </div>
+
+    <!-- NIÑO -->
+    <div class="product" data-category="niño" data-price="50000">
+      <img src="img/productos/nino1.png" alt="">
+      <h3>JOTA Kids</h3>
+      <p class="price">$50.000</p>
+      <select>
+        <option>2</option><option>4</option><option>6</option>
+        <option>8</option><option>10</option>
+        <option>12</option><option>14</option>
+      </select>
+      <button onclick="addToCart(this)">Agregar al carrito</button>
+    </div>
+
+    <!-- BEBE -->
+    <div class="product" data-category="bebe" data-price="45000">
+      <img src="img/productos/bebe1.png" alt="">
+      <h3>JOTA Baby</h3>
+      <p class="price">$45.000</p>
+      <select>
+        <option>0-3 meses</option>
+        <option>3-6 meses</option>
+        <option>6-12 meses</option>
+      </select>
+      <button onclick="addToCart(this)">Agregar al carrito</button>
+    </div>
+
+  </div>
+</section>
+
+<!-- ================= CARRITO ================= -->
+<section class="cart">
+  <h2>Carrito</h2>
+  <ul id="cartItems"></ul>
+  <p id="total">Total: $0</p>
+  <button class="checkout-btn" onclick="openCheckout()">Finalizar compra</button>
+</section>
+<button onclick="clearCart()">Vaciar carrito</button>
+
+
+<!-- ================= MODAL ================= -->
+<div class="checkout-modal" id="checkoutModal">
+  <div class="checkout-box">
+    <h3>Confirmar Pedido</h3>
+    <p>¿Deseas enviar tu pedido por WhatsApp?</p>
+    <button onclick="sendWhatsApp()">Enviar pedido</button>
+    <button onclick="closeCheckout()">Cancelar</button>
+  </div>
+</div>
+
+<!-- ================= CARRUSEL DTF ================= -->
+<section class="carousel">
+  <div class="carousel-track">
+    <!-- puedes agregar hasta 30 -->
+    <img src="img/dtf/dtf1.png">
+    <img src="img/dtf/dtf2.png">
+    <img src="img/dtf/dtf3.png">
+    <img src="img/dtf/dtf4.png">
+    <img src="img/dtf/dtf5.png">
+    <img src="img/dtf/dtf6.png">
+  </div>
+</section>
+
+<script src="js/app.js"></script>
+</body>
+</html>
+
+
+
+
